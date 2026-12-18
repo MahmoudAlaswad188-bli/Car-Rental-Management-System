@@ -1,0 +1,20 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build directories
+[Bb]in/
+[Oo]bj/
+
+# IDE
+.idea/
+
+# Logs
+*.log
+
+# Sensitive configuration
+appsettings.Development.json
+appsettings.Local.json
+.env
+.env.*
